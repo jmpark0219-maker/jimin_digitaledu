@@ -1,0 +1,6 @@
+{
+  "name": "Order Fix!",
+  "description": "중학생이 해외 카페에서 영어 주문 실수를 해결하는 연습을 할 수 있는 역할극 교육 웹앱",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
